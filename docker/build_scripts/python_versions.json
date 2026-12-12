@@ -35,23 +35,6 @@
       "sha256": "b8568470a622bc29c2e2dffead099b23b06b805d3bd76ea6aacc446087cc02dd"
     }
   },
-  "pp39-pypy39_pp73": {
-    "manylinux_2_17_x86_64": {
-      "version": "7.3.16",
-      "download_url": "https://downloads.python.org/pypy/pypy3.9-v7.3.16-linux64.tar.bz2",
-      "sha256": "16f9c5b808c848516e742986e826b833cdbeda09ad8764e8704595adbe791b23"
-    },
-    "manylinux_2_17_aarch64": {
-      "version": "7.3.16",
-      "download_url": "https://downloads.python.org/pypy/pypy3.9-v7.3.16-aarch64.tar.bz2",
-      "sha256": "de3f2ed3581b30555ac0dd3e4df78a262ec736a36fb2e8f28259f8539b278ef4"
-    },
-    "manylinux_2_17_i686": {
-      "version": "7.3.16",
-      "download_url": "https://downloads.python.org/pypy/pypy3.9-v7.3.16-linux32.tar.bz2",
-      "sha256": "583b6d6dd4e8c07cbc04da04a7ec2bdfa6674825289c2378c5e018d5abe779ea"
-    }
-  },
   "pp310-pypy310_pp73": {
     "manylinux_2_17_x86_64": {
       "version": "7.3.19",

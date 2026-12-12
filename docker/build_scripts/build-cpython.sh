@@ -44,7 +44,7 @@ if [ "${AUDITWHEEL_ARCH}" == "loongarch64" ]; then
 	PATCH_COMMIT="8138f8f7337d95bd098b398d368d4763861f2395"
 	PATCH_FILE_SHA256="0db461609cf8385b2859cf16b4e0aa6ef1f51d368e14bd35c4b8b35b8ca00738"
 	case "$CPYTHON_VERSION" in
-		3.9.*|3.10.*|3.11.*)
+		3.10.*|3.11.*)
 			PATCH_FILE="patch-configure-add-loongarch-triplet.patch"
 			PATCH_URL="https://github.com/astral-sh/python-build-standalone/raw/${PATCH_COMMIT}/cpython-unix"
 			fetch_source "${PATCH_FILE}" "${PATCH_URL}" "${PATCH_FILE_SHA256}"
@@ -66,7 +66,7 @@ elif [ "${BASE_POLICY}_${AUDITWHEEL_ARCH}" == "musllinux_armv7l" ]; then
 fi
 
 case "${CPYTHON_VERSION}" in
-	3.9.*|3.10.*) sed -i "s|/usr/local/include/sqlite3|/opt/_internal/sqlite3/include|g ; s|sqlite_extra_link_args = ()|sqlite_extra_link_args = ('-Wl,-rpath=/opt/_internal/sqlite3/lib',)|g" setup.py;;
+	3.10.*) sed -i "s|/usr/local/include/sqlite3|/opt/_internal/sqlite3/include|g ; s|sqlite_extra_link_args = ()|sqlite_extra_link_args = ('-Wl,-rpath=/opt/_internal/sqlite3/lib',)|g" setup.py;;
 	*) ;;
 esac
 
@@ -82,7 +82,7 @@ if [ "${MANYLINUX_DISABLE_CLANG}" -eq 0 ] && [ "${MANYLINUX_DISABLE_CLANG_FOR_CP
 	  *) PATCH_OMIT_LEAF_FRAME_POINTER=0; PATCH_NO_THUMB=0;;
 	esac
 	case "${CPYTHON_VERSION}" in
-		3.9.*|3.10.*|3.11.*|3.12.*|3.13.*|3.14.*) PATCH_OMIT_LEAF_FRAME_POINTER=0;;
+		3.10.*|3.11.*|3.12.*|3.13.*|3.14.*) PATCH_OMIT_LEAF_FRAME_POINTER=0;;
 		*) ;;
 	esac
 	if [ ${PATCH_OMIT_LEAF_FRAME_POINTER} -ne 0 ]; then

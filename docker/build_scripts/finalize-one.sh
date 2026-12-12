@@ -54,7 +54,7 @@ if "${PREFIX}/bin/python" -m pip -V &>/dev/null; then
 fi
 "${PREFIX}/bin/python" -m ensurepip --default-pip
 case ${PY_VER} in
-	3.9|3.10|3.11) "${PREFIX}/bin/python" -m pip uninstall -y setuptools;;
+	3.10|3.11) "${PREFIX}/bin/python" -m pip uninstall -y setuptools;;
 esac
 
 # Install pinned packages for this python version.
